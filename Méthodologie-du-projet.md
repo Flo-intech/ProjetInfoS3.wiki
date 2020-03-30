@@ -4,9 +4,9 @@ Utilisateur:
 L'utilisateur pourra choisir ses équipes et sports preférés, ainsi que les compétitions qu'il souhaite suivre.
 
 Interface:
--Mappemonde 
--Choix du sport 
--Choix pays
+- Mappemonde 
+- Choix du sport 
+- Choix pays
 
 Lien entre les deux:
 -compte créer pour suivre ses equipes dans les compétitions.
